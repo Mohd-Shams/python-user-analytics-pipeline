@@ -1,0 +1,20 @@
+{
+    "total_users": 8,
+    "average_age": 25.0,
+    "average_score": 76.375,
+    "top_performer": {
+        "id": 5,
+        "name": "David",
+        "age": 30,
+        "score": 95,
+        "city": "Bangalore"
+    },
+    "city_distribution": {
+        "Prayagraj": 1,
+        "Delhi": 2,
+        "Mumbai": 2,
+        "Bangalore": 1,
+        "Kolkata": 1,
+        "Chennai": 1
+    }
+}

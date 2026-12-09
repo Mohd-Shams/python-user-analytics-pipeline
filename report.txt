@@ -1,0 +1,13 @@
+
+    ========== USER ANALYTICS REPORT ==========
+
+    Total users   : 8
+    Average age   : 25.00
+    Average score : 76.38
+
+    Top Performer:
+    {'id': 5, 'name': 'David', 'age': 30, 'score': 95, 'city': 'Bangalore'}
+
+    Cities Distribution:
+    {'Prayagraj': 1, 'Delhi': 2, 'Mumbai': 2, 'Bangalore': 1, 'Kolkata': 1, 'Chennai': 1}
+    
